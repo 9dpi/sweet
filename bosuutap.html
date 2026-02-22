@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bộ Sưu Tập | SWEET & ATELIER</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="brand">SWEET</span>
+            <span class="sub-brand">ATELIER</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html" class="active" style="color: var(--accent-gold);">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#" id="cart-btn" class="cart-icon">
+                GIỎ HÀNG <span class="cart-count">0</span>
+            </a>
+            <button class="mobile-menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+    </div>
+
+    <main class="collections-section">
+        <div class="section-header">
+            <h1>Curated Collections</h1>
+            <p>Mỗi bộ sưu tập là một câu chuyện độc bản, nơi chúng tôi kết hợp tinh hoa của hương thơm và sự mềm mại của
+                chất liệu để kiến tạo phong cách sống thượng lưu.</p>
+        </div>
+
+        <div class="collections-list">
+            <div class="collection-item">
+                <div class="collection-img">
+                    <img src="images/p1_hero.jpg" alt="The Provence Dream">
+                </div>
+                <div class="collection-info">
+                    <span class="collection-num">COLLECTION 01</span>
+                    <h2 class="collection-title">THE PROVENCE DREAM</h2>
+                    <p class="collection-desc">Lấy cảm hứng từ những cánh đồng oải hương bất tận vùng Provence. Bộ sưu
+                        tập mang đến cảm giác thư thái tuyệt đối cho không gian nghỉ ngơi của bạn.</p>
+                    <a href="tinhdau.html" class="discover-btn">KHÁM PHÁ</a>
+                </div>
+            </div>
+
+            <div class="collection-item">
+                <div class="collection-img">
+                    <img src="images/p2_preview.jpg" alt="Linen Heritage">
+                </div>
+                <div class="collection-info">
+                    <span class="collection-num">COLLECTION 02</span>
+                    <h2 class="collection-title">LINEN HERITAGE</h2>
+                    <p class="collection-desc">Tôn vinh vẻ đẹp thô mộc và bền bỉ của sợi linen tự nhiên. Một sự kết hợp
+                        hoàn mỹ giữa thủ công truyền thống và thiết kế hiện đại.</p>
+                    <a href="dovai.html" class="discover-btn">KHÁM PHÁ</a>
+                </div>
+            </div>
+
+            <div class="collection-item">
+                <div class="collection-img">
+                    <img src="images/p4_hero.jpg" alt="Velvet Nightscape">
+                </div>
+                <div class="collection-info">
+                    <span class="collection-num">COLLECTION 03</span>
+                    <h2 class="collection-title">VELVET NIGHTSCAPE</h2>
+                    <p class="collection-desc">Đậm chất lãng mạn và quyến rũ với chất liệu nhung tuyết và hương hoa hồng
+                        Damask đỏ thắm. Đánh thức mọi giác quan trong đêm tiệc ấm cúng.</p>
+                    <a href="dovai.html" class="discover-btn">KHÁM PHÁ</a>
+                </div>
+            </div>
+
+            <div class="collection-item">
+                <div class="collection-img">
+                    <img src="images/p5_preview.jpg" alt="Oceanic Harmony">
+                </div>
+                <div class="collection-info">
+                    <span class="collection-num">COLLECTION 04</span>
+                    <h2 class="collection-title">OCEANIC HARMONY</h2>
+                    <p class="collection-desc">Mang hơi thở tươi mát của đại dương vào ngôi nhà bạn qua chất liệu cotton
+                        hữu cơ và hương vị muối biển tinh khiết.</p>
+                    <a href="tinhdau.html" class="discover-btn">KHÁM PHÁ</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="minimal-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 SWEET & ATELIER. ALL RIGHTS RESERVED.</p>
+            <div class="socials">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">FACEBOOK</a>
+                <a href="#">PINTEREST</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const navOverlay = document.getElementById('nav-overlay');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = navOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        });
+
+        // Intersection Observer for fade-in effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.collection-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(50px)';
+            item.style.transition = 'all 1s cubic-bezier(0.19, 1, 0.22, 1)';
+            observer.observe(item);
+        });
+    </script>
+</body>
+
+</html>

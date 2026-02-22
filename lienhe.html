@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ | SWEET & ATELIER</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="brand">SWEET</span>
+            <span class="sub-brand">ATELIER</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html" class="active" style="color: var(--accent-gold);">LIÊN HỆ</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#" id="cart-btn" class="cart-icon">
+                GIỎ HÀNG <span class="cart-count">0</span>
+            </a>
+            <button class="mobile-menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+    </div>
+
+    <main class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h1>Hãy Kết Nối Cùng Chúng Tôi</h1>
+                <p>Bạn có câu hỏi về sản phẩm hoặc muốn tìm hiểu thêm về dịch vụ thiết kế riêng? Chúng tôi luôn sẵn lòng
+                    lắng nghe và hỗ trợ bạn.</p>
+
+                <div class="info-details">
+                    <div class="info-item">
+                        <h3>Địa chỉ Ateliers</h3>
+                        <p>123 Đường Sáng Tạo, Quận 1, TP. Hồ Chí Minh</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p>vuquangcuong@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>Điện thoại</h3>
+                        <p>(+84) 90 123 4567</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form action="https://formspree.io/f/vuquangcuong@gmail.com" method="POST">
+                    <div class="form-group">
+                        <label for="name">Họ và tên</label>
+                        <input type="text" id="name" name="name" placeholder="Tên của bạn..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Địa chỉ Email</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Chủ đề</label>
+                        <input type="text" id="subject" name="subject" placeholder="Bạn quan tâm đến..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Lời nhắn</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Viết tin nhắn của bạn tại đây..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Gửi Lời Nhắn</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="minimal-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 SWEET & ATELIER. ALL RIGHTS RESERVED.</p>
+            <div class="socials">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">FACEBOOK</a>
+                <a href="#">PINTEREST</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const navOverlay = document.getElementById('nav-overlay');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = navOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        });
+    </script>
+</body>
+
+</html>

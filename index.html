@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWEET | Tinh Dầu & Đồ Vải Cao Cấp</title>
+    <meta name="description"
+        content="Khám phá thế giới tinh dầu và đồ vải cao cấp mang lại sự thư giãn tuyệt đối cho không gian sống của bạn.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="brand">SWEET</span>
+            <span class="sub-brand">ATELIER</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="active">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#" id="cart-btn" class="cart-icon">
+                GIỎ HÀNG <span class="cart-count">0</span>
+            </a>
+            <button class="mobile-menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+    </div>
+
+    <main class="hero">
+        <aside class="side-nav">
+            <ul class="nav-steps">
+                <li class="active" data-index="0">01</li>
+                <li data-index="1">02</li>
+                <li data-index="2">03</li>
+                <li data-index="3">04</li>
+                <li data-index="4">05</li>
+            </ul>
+        </aside>
+
+        <section class="hero-content">
+            <div class="product-display">
+                <div class="image-wrapper main-product">
+                    <img src="images/p1_hero.jpg" alt="Premium Essential Oil" id="hero-image">
+                    <div class="botanical-overlay">
+                        <img src="images/p1_botanical.jpg" alt="Botanical Element" class="floating-plant"
+                            id="botanical-image">
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-panel">
+                <div class="premium-badge">CAO CẤP <span class="purity" id="product-purity">100%</span></div>
+                <h1 class="product-title" id="product-title">PREMIUM BLOOM</h1>
+                <p class="description" id="product-desc">
+                    Được chiết xuất từ những cánh hoa oải hương vùng Provence và gỗ tuyết tùng ngàn năm.
+                    Mỗi giọt tinh dầu là một bản giao hương của thiên nhiên, mang lại sự tĩnh lặng và sang trọng cho tâm
+                    hồn.
+                </p>
+
+                <div class="serving-suggestion">
+                    <h3>Gợi ý sử dụng</h3>
+                    <div class="ingredients">
+                        <div class="item">
+                            <span class="label">Thành phần:</span>
+                            <span class="value" id="product-ingredients">Oải hương, Tuyết tùng, Bergamot</span>
+                        </div>
+                        <div class="item">
+                            <span class="label">Không gian:</span>
+                            <span class="value" id="product-space">Phòng ngủ, Spa tại gia</span>
+                        </div>
+                    </div>
+
+                    <div class="method">
+                        <h4>Cách dùng</h4>
+                        <p id="product-method">Nhỏ 3-5 giọt vào máy khuếch tán hoặc hòa vào nước ấm để ngâm chân trước
+                            khi ngủ.</p>
+                    </div>
+                </div>
+
+                <div class="cta-group">
+                    <button class="btn btn-primary">MUA NGAY</button>
+                    <button class="btn btn-secondary">KHÁM PHÁ THÊM</button>
+                </div>
+            </div>
+
+            <div class="secondary-visual">
+                <div class="decorative-circle">
+                    <svg viewBox="0 0 100 100" class="rotating-text">
+                        <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
+                            fill="transparent" />
+                        <text>
+                            <textPath xlink:href="#circlePath">ESTABLISHED 2024 • PREMIUM QUALITY • LUXURY EXPERIENCE •
+                            </textPath>
+                        </text>
+                    </svg>
+                    <div class="circle-inner">
+                        <img src="images/linen.png" alt="Aesthetic Linen" id="secondary-image">
+                    </div>
+                </div>
+                <div class="fabric-preview">
+                    <img src="images/p1_preview.jpg" alt="Luxury Linen" id="preview-image">
+                    <span id="preview-label">BST VẢI LINEN PHÁP</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="scroll-indicator">
+            <span class="line"></span>
+            <span class="label">SCROLL</span>
+        </div>
+    </main>
+
+    <script>
+        const products = [
+            {
+                title: "PREMIUM BLOOM",
+                purity: "100%",
+                desc: "Được chiết xuất từ những cánh hoa oải hương vùng Provence và gỗ tuyết tùng ngàn năm. Mang lại sự tĩnh lặng và sang trọng cho tâm hồn.",
+                ingredients: "Oải hương, Tuyết tùng, Bergamot",
+                space: "Phòng ngủ, Spa tại gia",
+                method: "Nhỏ 3-5 giọt vào máy khuếch tán hoặc hòa vào nước ấm để ngâm chân.",
+                heroImg: "images/p1_hero.jpg",
+                botanicalImg: "images/p1_botanical.jpg",
+                secondaryImg: "images/linen.png",
+                previewImg: "images/p1_preview.jpg",
+                previewLabel: "BST VẢI LINEN PHÁP"
+            },
+            {
+                title: "SILK SERENITY",
+                purity: "98%",
+                desc: "Sự kết hợp hoàn hảo giữa tinh dầu đàn hương và vỏ gối lụa cao cấp. Giúp cải thiện giấc ngủ và bảo vệ làn da của bạn mỗi đêm.",
+                ingredients: "Đàn hương, Ngọc lan tây, Lụa Mulberry",
+                space: "Phòng ngủ Master",
+                method: "Xịt nhẹ tinh dầu lên gối lụa trước khi ngủ 15 phút để hương thơm thẩm thấu.",
+                heroImg: "images/p2_hero.jpg",
+                botanicalImg: "images/p2_botanical.jpg",
+                secondaryImg: "images/linen.png",
+                previewImg: "images/p2_preview.jpg",
+                previewLabel: "BST LỤA MULBERRY"
+            },
+            {
+                title: "FOREST MIST",
+                purity: "PURE",
+                desc: "Mang cả khu rừng vào căn nhà của bạn với hương thông và rêu sồi. Một lựa chọn tuyệt vời cho những ai yêu thích sự tươi mát, gồ ghề.",
+                ingredients: "Gỗ thông, Rêu sồi, Cỏ hương bài",
+                space: "Phòng khách, Văn phòng",
+                method: "Sử dụng cùng đá khuếch tán để hương thơm tỏa ra một cách tự nhiên và bền bỉ.",
+                heroImg: "images/p3_hero.jpg",
+                botanicalImg: "images/p3_botanical.jpg",
+                secondaryImg: "images/linen.png",
+                previewImg: "images/p3_preview.jpg",
+                previewLabel: "THIÊN NHIÊN HOANG SƠ"
+            },
+            {
+                title: "VELVET EMBRACE",
+                purity: "LUXE",
+                desc: "Những tấm thảm và khăn trải bàn nhung mềm mại kết hợp cùng hương hoa hồng Damask đỏ thắm. Đỉnh cao của sự lãng mạn.",
+                ingredients: "Hoa hồng, Hổ phách, Nhung thêu",
+                space: "Phòng ăn, Không gian hẹn hò",
+                method: "Đốt nến thơm kèm theo để tạo nên một bầu không khí ấm cúng và đầy mê hoặc.",
+                heroImg: "images/p4_hero.jpg",
+                botanicalImg: "images/p4_botanical.jpg",
+                secondaryImg: "images/linen.png",
+                previewImg: "images/p4_preview.jpg",
+                previewLabel: "BST NHUNG CAO CẤP"
+            },
+            {
+                title: "OCEAN BREEZE",
+                purity: "FRESH",
+                desc: "Cảm giác nhẹ nhàng của vải cotton hữu cơ và hương muối biển. Thổi bùng năng lượng tươi mới cho ngày làm việc của bạn.",
+                ingredients: "Muối biển, Tảo bẹ, Cotton Organic",
+                space: "Toàn bộ không gian nhà",
+                method: "Pha loãng với nước cất để làm nước xịt thơm phòng mỗi buổi sáng sớm.",
+                heroImg: "images/p5_hero.jpg",
+                botanicalImg: "images/p5_botanical.jpg",
+                secondaryImg: "images/linen.png",
+                previewImg: "images/p5_preview.jpg",
+                previewLabel: "BST COTTON HỮU CƠ"
+            }
+        ];
+
+        const navItems = document.querySelectorAll('.nav-steps li');
+        const heroSection = document.querySelector('.hero-content');
+        const menuToggle = document.getElementById('menu-toggle');
+        const navOverlay = document.getElementById('nav-overlay');
+        let currentIndex = 0;
+        let isTransitioning = false;
+
+        function updateProduct(index) {
+            if (isTransitioning || index === currentIndex) return;
+            isTransitioning = true;
+            currentIndex = parseInt(index);
+            const data = products[currentIndex];
+
+            // Update active state in nav
+            navItems.forEach(nav => nav.classList.remove('active'));
+            navItems[currentIndex].classList.add('active');
+
+            // Fade out content
+            heroSection.style.opacity = '0';
+            heroSection.style.transform = 'translateY(20px)';
+            heroSection.style.transition = 'all 0.4s ease';
+
+            setTimeout(() => {
+                // Update content
+                document.getElementById('hero-image').src = data.heroImg;
+                document.getElementById('botanical-image').src = data.botanicalImg;
+                document.getElementById('secondary-image').src = data.secondaryImg;
+                document.getElementById('preview-image').src = data.previewImg;
+                document.getElementById('preview-label').innerText = data.previewLabel;
+                document.getElementById('product-title').innerText = data.title;
+                document.getElementById('product-purity').innerText = data.purity;
+                document.getElementById('product-desc').innerText = data.desc;
+                document.getElementById('product-ingredients').innerText = data.ingredients;
+                document.getElementById('product-space').innerText = data.space;
+                document.getElementById('product-method').innerText = data.method;
+
+                // Fade in content
+                heroSection.style.opacity = '1';
+                heroSection.style.transform = 'translateY(0)';
+
+                setTimeout(() => {
+                    isTransitioning = false;
+                }, 400);
+            }, 400);
+        }
+
+        // Mobile Menu Logic
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = navOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        });
+
+        // Click Logic
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const index = item.getAttribute('data-index');
+                updateProduct(index);
+            });
+        });
+
+        // Scroll Logic
+        window.addEventListener('wheel', (e) => {
+            if (isTransitioning) return;
+
+            if (e.deltaY > 0) {
+                if (currentIndex < products.length - 1) {
+                    updateProduct(currentIndex + 1);
+                }
+            } else {
+                if (currentIndex > 0) {
+                    updateProduct(currentIndex - 1);
+                }
+            }
+        });
+
+        // Touch Swipe Logic for Mobile
+        let touchStartY = 0;
+        let touchEndY = 0;
+
+        window.addEventListener('touchstart', (e) => {
+            touchStartY = e.changedTouches[0].screenY;
+        }, false);
+
+        window.addEventListener('touchend', (e) => {
+            touchEndY = e.changedTouches[0].screenY;
+            handleSwipe();
+        }, false);
+
+        function handleSwipe() {
+            if (isTransitioning) return;
+
+            const swipeDistance = touchStartY - touchEndY;
+            const threshold = 50;
+
+            if (swipeDistance > threshold) {
+                // Swipe Up -> Next product
+                if (currentIndex < products.length - 1) {
+                    updateProduct(currentIndex + 1);
+                }
+            } else if (swipeDistance < -threshold) {
+                // Swipe Down -> Previous product
+                if (currentIndex > 0) {
+                    updateProduct(currentIndex - 1);
+                }
+            }
+        }
+    </script>
+
+    <footer class="minimal-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 SWEET & ATELIER. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinh Dầu Cao Cấp | SWEET & ATELIER</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="brand">SWEET</span>
+            <span class="sub-brand">ATELIER</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html" class="active" style="color: var(--accent-gold);">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#" id="cart-btn" class="cart-icon">
+                GIỎ HÀNG <span class="cart-count">0</span>
+            </a>
+            <button class="mobile-menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+    </div>
+
+    <main class="product-grid-section">
+        <div class="section-header">
+            <h1>Bộ Sưu Tập Tinh Dầu</h1>
+            <p>Khám phá những mùi hương độc bản được chiết xuất từ thiên nhiên tinh khiết nhất, mang lại sự cân bằng cho
+                không gian sống của bạn.</p>
+        </div>
+
+        <div class="product-grid" id="oil-grid">
+            <!-- Sản phẩm sẽ được đổ từ JS -->
+        </div>
+    </main>
+
+    <footer class="minimal-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 SWEET & ATELIER. ALL RIGHTS RESERVED.</p>
+            <div class="socials">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">FACEBOOK</a>
+                <a href="#">PINTEREST</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const oils = [
+            {
+                name: "PREMIUM BLOOM",
+                desc: "Hương hoa oải hương vùng Provence kết hợp gỗ tuyết tùng.",
+                benefit: "Giảm căng thẳng, cải thiện giấc ngủ sâu.",
+                usage: "Nhỏ 3-5 giọt vào máy khuếch tán hoặc bồn tắm.",
+                price: "450.000đ",
+                img: "images/p1_hero.jpg",
+                badge: "BEST SELLER"
+            },
+            {
+                name: "SILK SERENITY",
+                desc: "Sự kết hợp hoàn hảo giữa tinh dầu đàn hương và ngọc lan tây.",
+                benefit: "Tạo không gian lãng mạn, thư giãn tinh thần cực độ.",
+                usage: "Xịt nhẹ lên gối hoặc sử dụng máy xông tinh dầu.",
+                price: "520.000đ",
+                img: "images/p2_hero.jpg",
+                badge: "NEW"
+            },
+            {
+                name: "FOREST MIST",
+                desc: "Mang cả khu rừng vào căn nhà của bạn với hương thông và rêu sồi.",
+                benefit: "Thanh lọc không khí, tăng cường sự tập trung.",
+                usage: "Sử dụng tại bàn làm việc hoặc phòng khách.",
+                price: "390.000đ",
+                img: "images/p3_hero.jpg",
+                badge: "PURE"
+            },
+            {
+                name: "VELVET EMBRACE",
+                desc: "Hương hoa hồng Damask đỏ thắm kết hợp hổ phách ấm áp.",
+                benefit: "Tăng năng lượng tích cực, khơi gợi cảm hứng.",
+                usage: "Phù hợp cho không gian tiệc tối hoặc phòng đọc sách.",
+                price: "480.000đ",
+                img: "images/p4_hero.jpg",
+                badge: "LUXE"
+            },
+            {
+                name: "OCEAN BREEZE",
+                desc: "Cảm giác nhẹ nhàng của muối biển và tảo bệ tươi mát.",
+                benefit: "Sảng khoái tức thì, xua tan cảm giác mệt mỏi.",
+                usage: "Sử dụng buổi sáng để bắt đầu ngày mới năng lượng.",
+                price: "420.000đ",
+                img: "images/p5_hero.jpg",
+                badge: "FRESH"
+            },
+            {
+                name: "ZEN GARDEN",
+                desc: "Sự thanh khiết của trà trắng và cỏ roi ngựa.",
+                benefit: "Cân bằng cảm xúc, tạo không gian thiền định.",
+                usage: "Nhỏ vào đá khuếch tán hoặc máy xông.",
+                price: "460.000đ",
+                img: "images/p1_hero.jpg",
+                badge: "ZEN"
+            },
+            {
+                name: "CITRUS BLAST",
+                desc: "Hỗn hợp cam ngọt, chanh vàng và bưởi hồng.",
+                benefit: "Khử mùi hiệu quả, mang lại sự tươi vui.",
+                usage: "Phòng bếp hoặc không gian sinh hoạt chung.",
+                price: "380.000đ",
+                img: "images/p2_hero.jpg",
+                badge: "ENERGY"
+            },
+            {
+                name: "EUCALYPTUS RECOVERY",
+                desc: "Khuynh diệp nguyên chất kết hợp bạc hà.",
+                benefit: "Thông mũi mát họng, hỗ trợ hệ hô hấp.",
+                usage: "Xông mặt hoặc nhỏ vào góc phòng tắm khi tắm nước nóng.",
+                price: "410.000đ",
+                img: "images/p3_hero.jpg",
+                badge: "RECOVERY"
+            },
+            {
+                name: "SANDALWOOD SOUL",
+                desc: "Hương gỗ đàn hương nồng ấm, sâu lắng giúp tâm hồn tĩnh lặng.",
+                benefit: "Xoa dịu tinh thần, hỗ trợ thiền định.",
+                usage: "Xông trước khi đi ngủ hoặc khi tập Yoga.",
+                price: "580.000đ",
+                img: "images/p1_hero.jpg",
+                badge: "MYSTIC"
+            }
+        ];
+
+        const grid = document.getElementById('oil-grid');
+
+        oils.forEach(oil => {
+            const card = `
+                <div class="product-card">
+                    <span class="badge">${oil.badge}</span>
+                    <div class="card-image">
+                        <img src="${oil.img}" alt="${oil.name}">
+                    </div>
+                    <div class="card-info">
+                        <h3>${oil.name}</h3>
+                        <p class="main-desc">${oil.desc}</p>
+                        <div class="extra-info">
+                            <div class="info-block">
+                                <strong style="color: var(--accent-gold); text-transform: uppercase; font-size: 0.7rem; display: block;">Công dụng:</strong>
+                                <span style="color: var(--text-muted);">${oil.benefit}</span>
+                            </div>
+                            <div class="info-block">
+                                <strong style="color: var(--accent-gold); text-transform: uppercase; font-size: 0.7rem; display: block;">Cách dùng:</strong>
+                                <span style="color: var(--text-muted);">${oil.usage}</span>
+                            </div>
+                        </div>
+                        <span class="price-tag">${oil.price}</span>
+                        <button class="add-to-cart">THÊM VÀO GIỎ</button>
+                    </div>
+                </div>
+            `;
+            grid.innerHTML += card;
+        });
+
+        // Mobile Menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const navOverlay = document.getElementById('nav-overlay');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = navOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        });
+    </script>
+</body>
+
+</html>

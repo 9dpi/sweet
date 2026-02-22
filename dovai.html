@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồ Vải Cao Cấp | SWEET & ATELIER</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="brand">SWEET</span>
+            <span class="sub-brand">ATELIER</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html" class="active" style="color: var(--accent-gold);">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="#" id="cart-btn" class="cart-icon">
+                GIỎ HÀNG <span class="cart-count">0</span>
+            </a>
+            <button class="mobile-menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav-overlay" id="nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="index.html">TRANG CHỦ</a>
+            <a href="tinhdau.html">TINH DẦU</a>
+            <a href="dovai.html">ĐỒ VẢI</a>
+            <a href="bosuutap.html">BỘ SƯU TẬP</a>
+            <a href="cauchuyen.html">CÂU CHUYỆN</a>
+            <a href="lienhe.html">LIÊN HỆ</a>
+        </nav>
+    </div>
+
+    <main class="product-grid-section">
+        <div class="section-header">
+            <h1>Chất Liệu & Thủ Công</h1>
+            <p>Sự kết hợp giữa sợi tự nhiên cao cấp và kỹ thuật may đo tỉ mỉ. Mang đến cảm giác mềm mại và sang trọng
+                cho từng ngóc ngách trong ngôi nhà bạn.</p>
+        </div>
+
+        <div class="product-grid" id="fabric-grid">
+            <!-- Content from JS -->
+        </div>
+    </main>
+
+    <footer class="minimal-footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 SWEET & ATELIER. ALL RIGHTS RESERVED.</p>
+            <div class="socials">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">FACEBOOK</a>
+                <a href="#">PINTEREST</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const products = [
+            {
+                name: "VỎ GỐI LỤA MULBERRY",
+                desc: "100% lụa tơ tằm tự nhiên, giúp bảo vệ tóc và làn da trong khi ngủ.",
+                material: "Lụa Mulberry 22 Momme tốt nhất thị trường.",
+                care: "Giặt tay nhẹ nhàng với nước ấm và sữa tắm dịu nhẹ.",
+                price: "850.000đ",
+                img: "images/p2_preview.jpg",
+                badge: "PREMIUM"
+            },
+            {
+                name: "TẤM TRẢI LINEN PHÁP",
+                desc: "Sợi linen tự nhiên nhập khẩu từ Pháp, càng dùng càng mềm mại.",
+                material: "100% Sợi thô Flax tự nhiên, thoáng khí tối đa.",
+                care: "Giặt máy chế độ nhẹ, không dùng chất tẩy mạnh.",
+                price: "2.400.000đ",
+                img: "images/p1_preview.jpg",
+                badge: "BEST SELLER"
+            },
+            {
+                name: "KHĂN TRẢI BÀN NHUNG",
+                desc: "Đỉnh cao của sự lãng mạn cho những bữa tối ấm cúng dưới ánh nến.",
+                material: "Vải nhung tuyết cao cấp, thêu tay tỉ mỉ.",
+                care: "Nên giặt khô để giữ được độ bóng và nếp vải.",
+                price: "1.200.000đ",
+                img: "images/p4_preview.jpg",
+                badge: "LUXE"
+            },
+            {
+                name: "CHĂN EM BÉ COTTON HỮU CƠ",
+                desc: "Siêu mềm mại và an toàn tuyệt đối cho làn da nhạy cảm của bé.",
+                material: "100% Cotton Organic chứng nhận GOTS.",
+                care: "Giặt máy nước ấm, sử dụng nước giặt không mùi.",
+                price: "950.000đ",
+                img: "images/p5_preview.jpg",
+                badge: "FOR BABY"
+            },
+            {
+                name: "KHĂN TẮM SỢI TRE",
+                desc: "Khả năng thấm hút gấp 3 lần cotton thường và kháng khuẩn tự nhiên.",
+                material: "70% Sợi tre, 30% Cotton cao cấp.",
+                care: "Thay khăn định kỳ 3-6 tháng để đảm bảo vệ sinh.",
+                price: "350.000đ",
+                img: "images/p3_preview.jpg",
+                badge: "NATURAL"
+            },
+            {
+                name: "TÚI VẢI CANVAS CAO CẤP",
+                desc: "Thiết kế tối giản, bền bỉ, đồng hành cùng bạn mọi lúc mọi nơi.",
+                material: "Vải Canvas dày dặn, quai đeo bọc da.",
+                care: "Giặt tay và phơi khô tự nhiên để giữ form túi.",
+                price: "280.000đ",
+                img: "images/linen.png",
+                badge: "TRENDING"
+            },
+            {
+                name: "BỘ GA GIƯỜNG TENCEL",
+                desc: "Mát lạnh như lụa, bền bỉ như cotton, chiết xuất từ gỗ khuynh diệp.",
+                material: "Vải Tencel 100s siêu mịn mượt.",
+                care: "Phơi trong bóng râm, tránh sấy ở nhiệt độ cao.",
+                price: "3.200.000đ",
+                img: "images/p2_preview.jpg",
+                badge: "SUMMER CHOICE"
+            },
+            {
+                name: "TẤM TRẢI SOFA LINEN",
+                desc: "Bảo vệ sofa và tạo điểm nhấn sang trọng cho nội thất phòng khách.",
+                material: "Linen thô dệt tay thủ công.",
+                care: "Vệ sinh bằng máy hút bụi định kỳ, giặt khô khi cần.",
+                price: "1.550.000đ",
+                img: "images/p1_preview.jpg",
+                badge: "HOME DECOR"
+            },
+            {
+                name: "VỎ CHĂN COTTON CAO CẤP",
+                desc: "Chất liệu cotton tơ tằm mềm mại, bóng mượt và cực kỳ thoáng mát.",
+                material: "80% Cotton, 20% Tơ tằm.",
+                care: "Giặt nước lạnh, tránh ánh nắng trực tiếp của mặt trời.",
+                price: "1.850.000đ",
+                img: "images/p4_preview.jpg",
+                badge: "SILKY"
+            }
+        ];
+
+        const grid = document.getElementById('fabric-grid');
+
+        products.forEach(p => {
+            const card = `
+                <div class="product-card">
+                    <span class="badge">${p.badge}</span>
+                    <div class="card-image">
+                        <img src="${p.img}" alt="${p.name}">
+                    </div>
+                    <div class="card-info">
+                        <h3>${p.name}</h3>
+                        <p class="main-desc">${p.desc}</p>
+                        <div class="extra-info">
+                            <div class="info-block">
+                                <strong style="color: var(--accent-gold); text-transform: uppercase; font-size: 0.7rem; display: block;">Chất liệu:</strong>
+                                <span style="color: var(--text-muted);">${p.material}</span>
+                            </div>
+                            <div class="info-block">
+                                <strong style="color: var(--accent-gold); text-transform: uppercase; font-size: 0.7rem; display: block;">Bảo quản:</strong>
+                                <span style="color: var(--text-muted);">${p.care}</span>
+                            </div>
+                        </div>
+                        <span class="price-tag">${p.price}</span>
+                        <button class="add-to-cart">THÊM VÀO GIỎ</button>
+                    </div>
+                </div>
+            `;
+            grid.innerHTML += card;
+        });
+
+        // Mobile Menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const navOverlay = document.getElementById('nav-overlay');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            document.body.style.overflow = navOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        });
+    </script>
+</body>
+
+</html>
